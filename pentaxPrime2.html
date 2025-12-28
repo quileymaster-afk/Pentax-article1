@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pentax III - Wookieepedia</title>
+    <style>
+        body {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            background-color: #f6f9fc;
+            color: #202122;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 25px;
+            border: 1px solid #a2a9b1;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            display: grid;
+            grid-template-columns: 1fr 320px;
+            gap: 25px;
+        }
+        h1 {
+            font-family: "Georgia", serif;
+            font-size: 2.4em;
+            border-bottom: 1px solid #a2a9b1;
+            padding-bottom: 0.2em;
+            margin-top: 0;
+            grid-column: 1 / -1;
+        }
+        h2 {
+            font-family: "Georgia", serif;
+            font-size: 1.7em;
+            border-bottom: 1px solid #a2a9b1;
+            margin-top: 1.5em;
+            padding-bottom: 5px;
+            clear: both;
+        }
+        h3 {
+            font-size: 1.3em;
+            margin-top: 1.2em;
+            color: #000;
+            clear: both;
+            border-bottom: 1px solid #eaecf0;
+        }
+        h4 {
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-top: 1em;
+            color: #444;
+        }
+        p { margin-bottom: 0.8em; text-align: justify; }
+        ul { margin-bottom: 0.8em; padding-left: 25px; }
+        
+        /* LINKS */
+        a { color: #0645ad; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        /* INFOBOX */
+        .infobox {
+            background-color: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            padding: 5px;
+            font-size: 0.9em;
+            grid-column: 2;
+            grid-row: 2 / 80;
+            height: fit-content;
+            float: right;
+            margin-left: 20px;
+        }
+        .infobox-title {
+            background-color: #b0c4de;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.25em;
+            border-radius: 2px;
+        }
+        .infobox-image {
+            background-color: #fff;
+            padding: 5px;
+            text-align: center;
+            border: 1px solid #ccc;
+            margin: 5px 0;
+        }
+        .infobox-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .infobox-caption {
+            font-size: 0.85em;
+            padding: 4px;
+            line-height: 1.3;
+        }
+        .infobox-header {
+            background-color: #c9d5e8;
+            padding: 4px;
+            font-weight: bold;
+            text-align: center;
+            margin-top: 5px;
+        }
+        .infobox-data {
+            display: flex;
+            justify-content: space-between;
+            padding: 4px 6px;
+            border-bottom: 1px solid #e1e1e1;
+        }
+        .infobox-label { font-weight: bold; color: #444; }
+
+        /* TOC */
+        .toc {
+            background-color: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            display: table;
+            padding: 10px 20px;
+            margin: 20px 0;
+            font-size: 0.95em;
+        }
+        .toc h3 { text-align: center; margin: 0 0 10px 0; font-size: 1em; }
+        .toc ul { list-style: none; padding: 0; margin: 0; }
+        .toc li { margin-bottom: 5px; }
+        .toc ul ul { padding-left: 20px; }
+
+        /* IN-TEXT IMAGES */
+        .thumb {
+            border: 1px solid #c8ccd1;
+            background-color: #f8f9fa;
+            font-size: 0.85em;
+            line-height: 1.3;
+            padding: 3px;
+            margin-bottom: 15px;
+        }
+        .thumb-right { float: right; margin-left: 20px; width: 300px; }
+        .thumb-left { float: left; margin-right: 20px; width: 300px; }
+        .thumb img { width: 100%; height: auto; border: 1px solid #ccc; }
+        .thumb-caption { padding: 5px 3px 0 3px; }
+
+        /* QUOTE */
+        .quote-box {
+            background-color: #fce4ec; 
+            border-left: 5px solid #d81b60;
+            padding: 15px;
+            margin: 20px 40px;
+            font-style: italic;
+            font-family: serif;
+            font-size: 1.1em;
+        }
+
+        /* CLEARFIX */
+        .content:after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Pentax III</h1>
+
+    <div class="infobox">
+        <div class="infobox-title">Pentax III</div>
+        
+        <div class="infobox-image">
+            <img src="pentax_1.jpg" alt="Pentax III Global View">
+            <div class="infobox-caption">Pentax III from orbit, showing the "Hive" density and district grid.</div>
+        </div>
+
+        <div class="infobox-header">Astrographical Data</div>
+        <div class="infobox-data">
+            <span class="infobox-label">Region</span>
+            <span>Core Worlds</span>
+        </div>
+        <div class="infobox-data">
+            <span class="infobox-label">Sector</span>
+            <span>Pentax Sector</span>
+        </div>
+        <div class="infobox-data">
+            <span class="infobox-label">System</span>
+            <span>Pentax System</span>
+        </div>
+        <div class="infobox-data">
+            <span class="infobox-label">Suns</span>
+            <span>1 (Pentax Prime)</span>
+        </div>
+        <div class="infobox-data">
+            <span class="infobox-label">Moons</span>
+            <span>2 (Par, Cree)</span>
+        </div>
+        <div class="infobox-data">
+            <span class="infobox-label">Grid Coords</span>
+            <span>L-9 (The Spin)</span>
+        </div>
+
+        <div class="infobox-header">Physical Data</div>
+        <div class="infobox-data">
+            <span class="infobox-label">Class</span>
+            <span>Terrestrial</span>
+        </div>
+        <div class="infobox-data">
+            <span class="infobox-label">Atmosphere</span>
+            <span>Type I (Breathable)</span>
+        </div>
+        <div class="infobox-data">
+            <span class="infobox-label">Climate</span>
+            <span>Controlled / Temperate</span>
+        </div>
+        <div class="infobox-data">
+            <span class="infobox-label">Primary Terrain</span>
+            <span>Ecumenopolis<br>Urban Mountains<br>Artificial Sea<br>Cavern Cities</span>
+        </div>
+
+        <div class="infobox-header">Societal Data</div>
+        <div class="infobox-data">
+            <span class="infobox-label">Native Species</span>
+            <span>Humans</span>
+        </div>
+        <div class="infobox-data">
+            <span class="infobox-label">Immigrant Species</span>
+            <span>Talz, Pantoran, Duro</span>
+        </div>
+        <div class="infobox-data">
+            <span class="infobox-label">Population</span>
+            <span>~600 Billion</span>
+        </div>
+        <div class="infobox-data">
+            <span class="infobox-label">Demonym</span>
+            <span>Pentaxian</span>
+        </div>
+        <div class="infobox-data">
+            <span class="infobox-label">Major Cities</span>
+            <span>District 001 (Finance)<br>District 433 (Capital)<br>District 312 (Iron Peaks)</span>
+        </div>
+        <div class="infobox-data">
+            <span class="infobox-label">Major Exports</span>
+            <span>Banking/Finance<br>Starships (Pen-Cree)<br>Droids</span>
+        </div>
+        <div class="infobox-data">
+            <span class="infobox-label">Affiliation</span>
+            <span>Infinite Empire (Ancient)<br>Galactic Republic<br>Galactic Empire<br>Pentaxian Corp. Council<br>New Republic</span>
+        </div>
+    </div>
+
+    <div class="content">
+        <p><b>Pentax III</b>, often referred to simply as <b>Pentax</b>, was a prominent ecumenopolis located in the <a href="#">Core Worlds</a> region of the galaxy. Situated in the <b>Pentax Sector</b> along the hyperspace route known as "The Spin," it was a foundational member of the Galactic Republic and a rival to industrial worlds like <a href="#">Kuat</a> and <a href="#">Corellia</a>.</p>
+        
+        <p>Known as the "White City" for its signature ferrocrete and blue-glass architecture, Pentax was famous for its unique vertical geography, where social class and density correlated with altitude. The planet was a financial fortress, housing the "Big Finance" banking clans in the equatorial spires, while 600 billion citizens lived in the sprawling latitudinal districts. Throughout its history, it transitioned from a Rakatan slave hub to a loyalist Republic world, before becoming a militarized industrial center under the <a href="#">Galactic Empire</a>.</p>
+
+        <div class="toc">
+            <h3>Contents</h3>
+            <ul>
+                <li><a href="#astro">1 Astrography</a></li>
+                <li><a href="#geography">2 Geography</a>
+                    <ul>
+                        <li><a href="#density">2.1 The Density Gradient</a></li>
+                        <li><a href="#sea">2.2 The Great Pentaxian Sea</a></li>
+                        <li><a href="#natural">2.3 Natural Zones ("The Lungs")</a></li>
+                        <li><a href="#mountains">2.4 The Iron Peaks & Caverns</a></li>
+                    </ul>
+                </li>
+                <li><a href="#transit">3 Planetary Transit System</a></li>
+                <li><a href="#districts">4 Major Districts</a></li>
+                <li><a href="#history">5 History</a>
+                    <ul>
+                        <li><a href="#prehistory">5.1 Pre-Republic & Rakatan Era</a></li>
+                        <li><a href="#oldrepublic">5.2 The Alsakan Conflicts</a></li>
+                        <li><a href="#hyperspace">5.3 The Great Hyperspace War</a></li>
+                        <li><a href="#highrepublic">5.4 The High Republic Era</a></li>
+                        <li><a href="#clonewars">5.5 The Clone Wars & Battle of Cree</a></li>
+                        <li><a href="#imperial">5.6 The Imperial Occupation</a></li>
+                        <li><a href="#civilwar">5.7 The Galactic Civil War</a></li>
+                    </ul>
+                </li>
+                <li><a href="#predra">6 Notable Figures: Predra Dorn</a></li>
+                <li><a href="#economy">7 Economy & The Fall of Pen-Cree</a></li>
+            </ul>
+        </div>
+
+        <h2 id="astro">Astrography</h2>
+        
+        <div class="thumb thumb-right">
+            <img src="pentax_7.jpg" alt="Galactic Map Location">
+            <div class="thumb-caption">Pentax III's location in "The Spin" region of the Core Worlds, a critical hyperlane junction connecting Coruscant to the Northern Dependencies.</div>
+        </div>
+
+        <p>Pentax III orbits the yellow star <b>Pentax Prime</b> in the L-9 grid coordinates. It is the primary world of the Pentax Sector, a wealthy sub-region of the Core Worlds known as <b>"The Spin."</b> The Spin consists of a tight cluster of ancient worlds that were among the first to be charted by the early Republic explorers.</p>
+        <p>Due to its proximity to the <b>Perlemian Trade Route</b>, Pentax serves as a "Gatekeeper World," acting as a logistical choke point for trade entering the Deep Core from the Northern Dependencies. This strategic location has made it a prize in almost every major galactic conflict.</p>
+
+        <h2 id="geography">Geography</h2>
+        
+        <div class="thumb thumb-left">
+            <img src="pentax_2.jpg" alt="Night side of Pentax III">
+            <div class="thumb-caption">The night side of Pentax III, showing the "molten veins" of the high-density districts glowing against the cooler residential zones.</div>
+        </div>
+
+        <p>Pentax III was an ecumenopolis, but unlike the chaotic layers of Coruscant, it was built on a strict master plan known as the <b>Latitudinal Lattice</b>. The planet's infrastructure was dominated by the <b>Vertical Web</b>, a massive network of enclosed bridges, vacuum-tube trains, and suspension plazas that allowed citizens to traverse the entire globe without touching the ground.</p>
+
+        <h3 id="density">The Density Gradient</h3>
+        <p>The planet's geography was defined by a slope of density rising from the poles to the equator:</p>
+        <ul>
+            <li><b>The Poles (The Iceboxes):</b> The Arctic and Antarctic circles were industrial zones dedicated to planetary maintenance.</li>
+            <li><b>The Mid-Latitudes (The Sprawl):</b> Covering the temperate zones, these areas featured "Mid-Rise" mega-blocks (50-100 stories). This was the primary residential zone for the working class.</li>
+            <li><b>The Equator (The Spine):</b> A continuous belt of hyper-skyscrapers encircling the planet. Buildings here reached heights of 6 to 8.5 kilometers.</li>
+        </ul>
+
+        <div class="thumb thumb-right">
+            <img src="pentax_5.jpg" alt="Surface Level of Pentax">
+            <div class="thumb-caption">A view of the lower-density "Mid-Latitude" residential zones, where the Vertical Web connects smaller arcologies rather than massive spires.</div>
+        </div>
+        <p>While the Equatorial Ring scraped the edge of space, the surface level of the mid-latitudes (seen above) was often shrouded in perpetual twilight due to the density of the bridges above. However, unlike the slums of Coruscant's underworld, Pentaxian lower levels were well-maintained, thanks to the planet's obsession with order and cleanliness.</p>
+
+        <h3 id="sea">The Great Pentaxian Sea</h3>
+        <p>The <b>Great Pentaxian Sea</b> was the last remaining natural body of water on the planet's surface. Located adjacent to District 001, it was actually a highly engineered "museum ocean," preserved from the planet's pre-urban history. The water was heavily filtered, heated, and oxygenated by sub-aquatic droid stations to maintain a tropical blue hue year-round.</p>
+        <p>The coastline was strictly controlled, serving as the "Gold Coast" for the ultra-wealthy. Only the highest-ranking members of the Corporate Council and the Banking Clans were permitted to own estates with direct water access. Rumors persisted that the sea hid a massive underwater databank known as the <b>"Deep Vault,"</b> where the planet's most sensitive financial records were stored in a hydrostatic lock beneath the seabed.</p>
+
+        <h3 id="natural">Natural Zones ("The Lungs")</h3>
+        <p>To combat the immense heat and CO2 generated by 600 billion beings, Pentax maintained strict ecological zones known as <b>"The Lungs."</b> These were sector-sized nature preserves spaced evenly every 50 districts along the equator. Unlike the accidental wilderness of Coruscant's lower levels, The Lungs were meticulously manicured biomes enclosed in massive transparisteel domes.</p>
+        <ul>
+            <li><b>Function:</b> They served as massive biological air filtration systems.</li>
+            <li><b>Access:</b> Entry was restricted to "Green Pass" holders—usually government officials or scientists. Most citizens only saw The Lungs from the high-speed transit tubes that dissected them.</li>
+            <li><b>Flora:</b> These zones preserved the original, pre-urbanization flora of Pentax, including the towering <b>Pentaxian Iron-Trees</b>, whose metallic-infused bark allowed them to grow through ferrocrete foundations.</li>
+        </ul>
+
+        <h3 id="mountains">The Iron Peaks & Cavern Cities</h3>
+        <p>The <b>Iron Peaks</b> were a massive, granite mountain range that the city did not pave over, but rather built *into*. In District 312, arcologies were carved directly into the rock face, creating "geo-scrapers" that extended deep underground rather than just rising up. These structures were considered the safest real estate on the planet, capable of withstanding orbital bombardment.</p>
+        <p>Below the surface, the planet was honeycombed with <b>Cavern Cities</b>. Originally ancient Rakatan mines, these massive voids were terraformed and pressurized. They housed the planet's non-human population (primarily Talz and Pantorans) who preferred the cooler, regulated temperatures of the crust. Unlike the "Undercity" of other worlds, these caverns were brightly lit with full-spectrum arrays and had their own distinct culture, separate from the "Spire Dwellers" above.</p>
+
+        <h2 id="transit">Planetary Transit System</h2>
+        
+        <div class="thumb thumb-left">
+            <img src="pentax_3.jpg" alt="Aerial Infrastructure">
+            <div class="thumb-caption">The complex "Vertical Web" transit system showing the layering of bridges.</div>
+        </div>
+
+        <p>The Pentaxian economy relied on the rapid movement of its workforce. The transit network was divided into three distinct layers:</p>
+        <ul>
+            <li><b>The Repulsor Trams (Local):</b> For travel within a district, citizens used open-air repulsor trams that glided along magnetic rails attached to the sides of buildings. These were free for all citizens and ran 24/7.</li>
+            <li><b>The Vertical Web (Inter-District):</b> A lattice of enclosed pedestrian bridges and moving walkways connecting the mid-levels. This system allowed for the "Dry Run," letting citizens cross continents without exposure to the elements.</li>
+            <li><b>The Pulse (Planetary):</b> The crown jewel of Pentaxian engineering. The Pulse was a network of subterranean vacuum-tube trains that utilized mag-lev technology in a near-vacuum environment. These trains reached speeds of 4,000 km/h, allowing a commuter to travel from the North Pole to the Equator in exactly <b>80 minutes</b>.</li>
+        </ul>
+
+        <h2 id="districts">Major Districts</h2>
+        
+        <h4>Financial District 001 ("Big Finance")</h4>
+        <p>The seat of the Pentaxian Corporate Council. This district was characterized by wide boulevards, actual sunlight access, and low-density spacing—an immense luxury. The buildings here were not residential spires, but crystalline monoliths dedicated to the Banking Clans.</p>
+        
+        <h4>District 433 (The Capital Spire)</h4>
+        <p>The administrative heart of the planet. It was dominated by the <b>Governor’s Spire</b>, an 8.5-kilometer needle that pierced the cloud layer. During the Imperial era, the top 100 floors were restricted to military personnel, serving as the orbital traffic control nexus.</p>
+        
+        <h4>District 312 ("The Iron Peaks")</h4>
+        <p>The militarized zone built into the mountains. This district housed the planetary shield generators and the garrisons for the planetary security forces.</p>
+        
+        <h4>District 08 ("The Neon Mile")</h4>
+        <p>The entertainment capital. District 08 was a sensory overload of holographic advertisements, casinos, and the massive <b>Apex Arena</b> (home of the Pentax Pikes). It was said that District 08 consumed more power in a single night than the entire moon of Par did in a year.</p>
+
+        <h2 id="history">History</h2>
+
+        <h3 id="prehistory">Pre-Republic & Rakatan Era</h3>
+        <p>Tens of thousands of years before the Battle of Yavin, Pentax III was a lush, terrestrial world conquered by the <b>Infinite Empire</b> of the Rakata. The Rakata utilized the planet as a slave colony, strip-mining its crust for minerals to fuel their Star Forge war machine. Ancient Rakatan subterranean prisons are still occasionally discovered by deep-mining droids.</p>
+
+        <h3 id="oldrepublic">The Alsakan Conflicts</h3>
+        <p>Following the collapse of the Infinite Empire, Pentax was settled by Core World colonists. During the <b>Alsakan Conflicts</b> (17,000 BBY – 3,000 BBY), Pentax staunchly sided with <b>Coruscant</b>. Its location in "The Spin" made it a vital logistical hub for Coruscanti fleets. This loyalty cemented Pentax's status as a "True Core" world.</p>
+
+        <h3 id="hyperspace">The Great Hyperspace War</h3>
+        
+        <div class="thumb thumb-right">
+            <img src="pentax_6.jpg" alt="Sith Bombardment of Pentax">
+            <div class="thumb-caption">Sith warships bombard the surface of Pentax III during the Great Hyperspace War (c. 5000 BBY).</div>
+        </div>
+        
+        <p>In 5000 BBY, Pentax possessed a Kuat-style orbital ring. During Naga Sadow's invasion, Sith warships targeted the ring's stabilizers. The resulting collapse caused a "Glassing Event" that destroyed much of the surface ecology. In the aftermath, the Pentaxians chose not to rebuild the ring, instead moving heavy industry to the moons <b>Par</b> and <b>Cree</b> to protect the population.</p>
+
+        <h3 id="highrepublic">The High Republic Era</h3>
+        
+        <div class="thumb thumb-left">
+            <img src="pentax_4.jpg" alt="High Republic Era Pentax">
+            <div class="thumb-caption">Pentax III during the High Republic Era (c. 200 BBY). Note the warm orange and gold lighting.</div>
+        </div>
+        
+        <p>The era known as the <b>High Republic</b> was Pentax's Golden Age. The planet was bathed in warm sodium-orange lighting, symbolizing prosperity. The <b>Pentaxian Jedi Academy</b> was established during this time, focusing on diplomacy and trade negotiation rather than combat. The "Vertical Web" was expanded, connecting the northern and southern hemispheres with continuous pedestrian skylanes.</p>
+
+        <h3 id="clonewars">The Clone Wars & The Battle of Cree</h3>
+        <p>Pentax remained loyal to the Republic during the Separatist Crisis, though its Corporate Council was initially tempted by the Banking Clan's offers. The planet became a target due to the strategic importance of the <b>Pen-Cree Shipyards</b>.</p>
+        <p><b>The Battle of Cree (21 BBY):</b> In a surprise offensive, a CIS fleet commanded by Admiral Trench dropped out of hyperspace dangerously close to the moon of Cree. Their objective was to capture the luxury shipyards and retool them for Frigate production. The Republic garrison was caught off guard, but the local Jedi General, <b>Kaelen Vos</b>, mobilized the Planetary Defense Force.</p>
+        <p>The battle was fought not in space, but on the hulls of the drydocks themselves. Clone Jet Troopers engaged B2 Super Battle Droids in zero-gravity combat along the scaffoldings. The Republic ultimately held the line, but the CIS managed to crash a disabled <i>Lucrehulk</i>-class battleship into the moon's surface before retreating. The impact kicked up a debris cloud that rained "burning metal" onto Pentax III for weeks, a psychological scar that hardened the population against the Separatists.</p>
+
+        <h3 id="imperial">The Imperial Occupation</h3>
+        <p>Following <b>Order 66</b>, the local Jedi Academy was purged. The native-born politician <b>Forz Meero</b> was appointed Imperial Governor. Meero nationalized Pen-Cree Industries, forcing the shipyards to stop building luxury liners and start producing <i>Imperial</i>-class Star Destroyers. Under Meero, the planet's lighting was shifted from the warm orange of the Republic to a cold, clinical "Imperial Blue."</p>
+
+        <h2 id="predra">Notable Figures: Predra Dorn</h2>
+        
+        <div class="thumb thumb-right">
+            <img src="pentax_8.jpg" alt="Imperial Officer Predra Dorn">
+            <div class="thumb-caption">Lieutenant Predra Dorn, a native Pentaxian officer who served in the Imperial Navy.</div>
+        </div>
+        
+        <p><b>Predra Dorn</b> was a high-ranking officer in the Imperial Navy and a native of Pentax III. Born in <b>District 12</b> ("Highside"), Dorn was the daughter of a Pen-Cree shipyard engineer. She enrolled in the Imperial Academy on Coruscant but requested transfer back to the Pentax Sector Fleet to protect her homeworld.</p>
+        <p>Dorn was known for her strict adherence to "Pentaxian Discipline"—a belief that order and cleanliness were the foundations of civilization. Unlike many Imperial officers who viewed their posts as stepping stones to the Core, Dorn was fiercely protective of Pentax. However, her loyalty was tested during the <b>Celebration Massacre</b>, where she reportedly refused an order to fire on a civilian transport attempting to flee the blockade.</p>
+
+        <h3 id="civilwar">The Galactic Civil War</h3>
+        <div class="quote-box">
+            "The bridges ran red, then they ran silent." <br>— Survivor of the District 433 Massacre.
+        </div>
+        <p><b>The Celebration Massacre (4 ABY):</b> When news of the Emperor's death at Endor reached Pentax, millions of citizens flooded the Equatorial Ring in celebration. Governor Meero, fearing an uprising, ordered the orbital garrison to open fire. This atrocity shattered any remaining loyalty to the Empire and radicalized the population, leading to the planet's eventual liberation by the New Republic in 7 ABY.</p>
+
+        <h2 id="economy">Economy & The Fall of Pen-Cree</h2>
+        <p>Pentax III was one of the "Five Titans" of Core World finance. However, its industrial sector suffered a catastrophic collapse following the war.</p>
+        
+        <h4>The Downfall of Pen-Cree Industries</h4>
+        <p>For centuries, <b>Pen-Cree Industries</b> was the galaxy's premier manufacturer of luxury star liners, rivaling Corellia. During the Imperial era, the company was nationalized and its delicate tooling was ripped out to accommodate the mass production of heavy warship armor. The skilled artisans who built luxury yachts were replaced by droids programmed for welding durasteel hulls.</p>
+        <p>After the Liberation in 7 ABY, Pen-Cree attempted to pivot back to the luxury market. However, their infrastructure was ruined, and their reputation was tarnished by their association with the Imperial war machine. The final nail in the coffin was the launch of the <i>Stardust Queen</i>, a prototype liner that suffered a catastrophic hull failure on its maiden voyage due to "war-grade micro-fractures" in the keel. The company declared bankruptcy in 9 ABY, leading to mass unemployment on the moon of Cree and a permanent economic scar on the Pentaxian system.</p>
+
+    </div>
+</div>
+
+</body>
+</html>
